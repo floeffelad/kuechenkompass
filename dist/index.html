@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#ffffff">
+  <title>Küchenkompass | NR Küchen</title>
+  <link rel="stylesheet" href="assets/planer.css">
+  <script src="assets/projekte.js" defer></script>
+  <script src="assets/planer.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <img class="brand-logo" src="assets/nr-kuechen-logo.png" width="500" height="135" alt="NR Küchen">
+    <div class="mast-heading">
+      <span class="mast-title">Küchenkompass</span>
+      <span class="mast-tagline">In 5 Schritten zur passenden NR Küche</span>
+    </div>
+    <span class="origin">Schwäbisch Hall</span>
+  </header>
+  <main class="workspace">
+    <aside class="reference" aria-label="Küchenreferenz und aktuelle Auswahl">
+      <div class="scene" id="scene">
+        <div class="scene-photo" id="scene-photo">
+          <img class="scene-image" src="assets/holz.webp" alt="" fetchpriority="high">
+          <div class="scene-caption" aria-live="polite"><span></span><p id="image-caption">Natur &amp; Holz</p><small>Stilreferenz</small></div>
+        </div>
+        <div class="scene-detail" id="scene-detail" aria-live="polite" hidden></div>
+      </div>
+      <dl class="specs" id="specs" aria-live="polite">
+        <div><dt>Stil</dt><dd>Natur &amp; Holz</dd></div>
+        <div><dt>Raumform</dt><dd>Offen</dd></div>
+        <div><dt>Arbeitsplatte</dt><dd>Offen</dd></div>
+      </dl>
+    </aside>
+    <section class="planning" aria-label="Küche konfigurieren">
+      <nav class="progress" aria-label="Konfigurationsschritte" id="progress"></nav>
+      <form id="planner">
+        <div id="stage" class="stage"></div>
+        <div class="actions" id="actions">
+          <button class="back" type="button" id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>Zurück</button>
+          <button class="primary" type="button" id="next">Weiter</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
